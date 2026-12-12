@@ -110,8 +110,11 @@ PROJECT STRUCTURE
 
 - README.md – Project documentation
 - Employee_Performance_Analysis_Dashboard.xlsx – Excel workbook containing sample data, PivotTables, PivotCharts, and the dashboard
-- dashboard-screenshot.png – Dashboard preview image
-
+-dashboard-preview.png
 PROJECT NOTE
 
-This is a learning and portfolio project created using sample data. Employee names and figures are illustrative and do not represent actual company performance.
+This is a learning and portfolio project created using sample data. Employee names and figures are illustrative and do not represent actual company performance. Dashboard Preview
+
+ Dashboard Preview
+
+![Workforce Sales Performance Dashboard](dashboard-preview.png)
